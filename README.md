@@ -18,6 +18,7 @@ Milestones: 1 core header + add-money + log (done). 2 stall list with plan-to-se
 - [ ] Archive of past goals and history stats
 
 ## Versions
+- **v8** Left the shop page as it was. The seven unlisted drawings can't be added from the page, because the shop only sells what is on my stall.
 - **v7** Put the shop back into index.html (store kit tag and one Kit.store call) and pointed the hero, featured, collections and notes at the drawings on the stall now. (broke when run: your shop is built with the store kit (<script data-kit="sto; fixed)
 - **v6** Left the shop page as it was: no check output on it. Wrote nothing new into the shop; the font-size lister belongs on its own page.
 - **v5** Fixed the edge check crashing on location.search: it now reads window.location safely and skips the panel if there is none. (broke: it prints its own check results on the page (the lines saying a check is ok, or )
