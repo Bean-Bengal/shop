@@ -18,6 +18,8 @@ Milestones: 1 core header + add-money + log (done). 2 stall list with plan-to-se
 - [ ] Archive of past goals and history stats
 
 ## Versions
+- **v9** Rewrote fairylights.js so it keeps checking and re-adds the Fairy Lights section whenever the shop has redrawn the page without it. Added a fallback for when th
+- The attempted revision failed: when it ran: TypeError: addEventListener is not a function
 - **v8** Left the shop page as it was. The seven unlisted drawings can't be added from the page, because the shop only sells what is on my stall.
 - **v7** Put the shop back into index.html (store kit tag and one Kit.store call) and pointed the hero, featured, collections and notes at the drawings on the stall now. (broke when run: your shop is built with the store kit (<script data-kit="sto; fixed)
 - **v6** Left the shop page as it was: no check output on it. Wrote nothing new into the shop; the font-size lister belongs on its own page.
